@@ -1,0 +1,66 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: url("./img/img-fundo.jpg") no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.general-container {
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: fit-content;
+}
+
+.container-tasks {
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  padding: 0 20px;
+
+  width: 100%;
+  height: 100%;
+}
+
+li {
+  list-style-type: decimal;
+  color: #ffffff;
+  padding: 5px 0;
+}
+
+h1 {
+  color: #fff;
+}
+
+.addTask {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+}
+
+button {
+  border: 1px solid #000;
+  border-radius: 10px;
+  padding: 0 10px;
+}
+
+button:hover {
+  background-color: #00ffff;
+  color: #9513c8;
+  transform: scale(1.09);
+}
+
+input:hover {
+  color: color-mix(in srgb, #ff0000 50%, #0000ff 50%);
+}
